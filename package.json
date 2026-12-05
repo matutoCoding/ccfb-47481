@@ -1,0 +1,29 @@
+{
+  "name": "lpbf-sim-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "激光选区熔化(LPBF)熔池与层间温度仿真系统 — TypeScript + WebGPU, 确定性热仿真内核",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:web": "vite build",
+    "typecheck": "tsc --noEmit",
+    "gen-parts": "tsx scripts/gen-parts.ts",
+    "bench": "tsx scripts/bench.ts",
+    "selftest": "tsx scripts/selftest.ts",
+    "calib": "tsx scripts/calib.ts",
+    "smoke:browser": "node scripts/smoke-browser.mjs",
+    "smoke:interact": "node scripts/smoke-interact.mjs"
+  },
+  "devDependencies": {
+    "@types/earcut": "^2.1.4",
+    "@types/node": "^22.20.7",
+    "tsx": "^4.19.4",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.19"
+  },
+  "dependencies": {
+    "earcut": "^2.2.4"
+  }
+}
