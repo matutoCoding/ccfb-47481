@@ -1,0 +1,26 @@
+{
+  "name": "lpbf-meltpool-sim",
+  "version": "1.0.0",
+  "private": true,
+  "description": "激光选区熔化(LPBF)熔池与层间温度仿真系统 - TypeScript + WebGPU",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "bench": "esbuild scripts/bench.ts --bundle --platform=node --format=cjs --outfile=scripts/.bench.cjs && node scripts/.bench.cjs",
+    "test:core": "esbuild scripts/selftest.ts --bundle --platform=node --format=cjs --outfile=scripts/.selftest.cjs && node scripts/.selftest.cjs"
+  },
+  "devDependencies": {
+    "@types/earcut": "^2.1.4",
+    "@webgpu/types": "^0.1.54",
+    "esbuild": "^0.24.0",
+    "puppeteer-core": "^23.11.1",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11"
+  },
+  "dependencies": {
+    "earcut": "^2.2.4"
+  }
+}
